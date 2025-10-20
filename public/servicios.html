@@ -4,6 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nuestros Servicios - Zyntra</title>
+  
+  <!-- Optimización SEO y de rendimiento -->
+  <meta name="description" content="Descubre los servicios de Zyntra: creación de páginas web, mantenimiento técnico y soluciones de automatización a medida para impulsar tu futuro digital.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
   <link rel="stylesheet" href="style.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
@@ -14,7 +20,7 @@
   <header class="main-header">
     <div class="header-container">
       <div class="logo-container">
-        <a href="index.html" class="logo-link"><img src="logo.png" alt="Logo Zyntra" class="logo"></a>
+        <a href="index.html" class="logo-link"><img src="logo.png" alt="Logo Zyntra" class="logo" loading="eager" decoding="async"></a>
         <h1 class="brand-name">Zyntra</h1>
       </div>
       <nav class="nav" id="main-nav">
@@ -36,21 +42,22 @@
 
         <!-- Tarjeta de Servicio 1: Creación Web -->
         <div class="service-card">
-          <img src="servicio-web.jpg" alt="Creación de páginas web" class="service-image">
+          <!-- Optimización: Carga diferida (lazy loading) para imágenes que no están en la parte superior -->
+          <img src="servicio-web.jpg" alt="Personas colaborando en el diseño de una página web en un monitor" class="service-image" loading="lazy" decoding="async">
           <h3>Creación de Páginas Web</h3>
           <button class="btn-modal" data-modal-target="#modal-web">Ver Detalles</button>
         </div>
 
         <!-- Tarjeta de Servicio 2: Mantenimiento -->
         <div class="service-card">
-          <img src="servicio-mantenimiento.jpg" alt="Mantenimiento y soporte técnico" class="service-image">
+          <img src="servicio-mantenimiento.jpg" alt="Código de programación en una pantalla de ordenador" class="service-image" loading="lazy" decoding="async">
           <h3>Mantenimiento y Soporte</h3>
           <button class="btn-modal" data-modal-target="#modal-mantenimiento">Ver Detalles</button>
         </div>
 
         <!-- Tarjeta de Servicio 3: Automatización -->
         <div class="service-card">
-          <img src="servicio-automatizacion.jpg" alt="Automatización y programación a medida" class="service-image">
+          <img src="servicio-automatizacion.jpg" alt="Mujer sonriendo frente a una pantalla con código complejo" class="service-image" loading="lazy" decoding="async">
           <h3>Automatización a Medida</h3>
           <button class="btn-modal" data-modal-target="#modal-automatizacion">Ver Detalles</button>
         </div>
@@ -63,14 +70,12 @@
     <p>© 2025 Zyntra. Todos los derechos reservados.</p>
   </footer>
 
-  <!-- ======================================================= -->
-  <!-- ===========   VENTANAS EMERGENTES (MODALES) =========== -->
-  <!-- ======================================================= -->
+  <!-- Ventanas Emergentes (Modales) -->
 
   <!-- Modal para Creación Web -->
   <div class="modal-overlay" id="modal-web">
     <div class="modal-content">
-      <button class="modal-close">&times;</button>
+      <button class="modal-close" aria-label="Cerrar ventana">&times;</button>
       <h2>🌐 Creación de Páginas Web</h2>
       <p>Transformamos tu idea en una realidad digital. Creamos sitios web únicos, rápidos y totalmente adaptables a cualquier dispositivo (responsive).</p>
       <h4>Ventajas Clave:</h4>
@@ -86,7 +91,7 @@
   <!-- Modal para Mantenimiento y Soporte -->
   <div class="modal-overlay" id="modal-mantenimiento">
     <div class="modal-content">
-      <button class="modal-close">&times;</button>
+      <button class="modal-close" aria-label="Cerrar ventana">&times;</button>
       <h2>⚙️ Mantenimiento y Soporte</h2>
       <p>Nos encargamos de la salud técnica de tu web para que tú te centres en tu negocio. Tu tranquilidad es nuestra prioridad.</p>
       <h4>Ventajas Clave:</h4>
@@ -102,7 +107,7 @@
   <!-- Modal para Automatización -->
   <div class="modal-overlay" id="modal-automatizacion">
     <div class="modal-content">
-      <button class="modal-close">&times;</button>
+      <button class="modal-close" aria-label="Cerrar ventana">&times;</button>
       <h2>🤖 Automatización a Medida</h2>
       <p>Detectamos tareas repetitivas en tu flujo de trabajo y creamos herramientas de software que las hacen por ti. Ahorra tiempo, dinero y reduce errores humanos.</p>
       <h4>Ventajas Clave:</h4>
